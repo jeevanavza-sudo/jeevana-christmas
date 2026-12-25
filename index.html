@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jeevana's Christmas Tree</title>
+<style>
+:root{--pine:#173f32;--deep:#102d25;--red:#9e2938;--gold:#e7c98b;--cream:#fff8eb;--muted:#e8ddc9}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 12%,#315b48 0,#173f32 43%,#102d25 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:47px 47px}
+.wrap{width:min(940px,92%);margin:auto;padding:34px 0 48px;text-align:center;position:relative}
+.kicker{letter-spacing:.24em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}h1{font-weight:400;font-size:clamp(36px,7vw,66px);line-height:1.04;margin:14px 0 10px;color:#fff4dd}h1 span{color:var(--gold);font-style:italic}.sub{font-size:17px;color:var(--muted);margin:0 auto;max-width:560px;line-height:1.6}
+.rule{width:90px;height:1px;background:var(--gold);margin:25px auto 22px;opacity:.8}
+.scene{position:relative;margin:0 auto 24px;width:min(390px,90vw);height:400px;display:flex;align-items:center;justify-content:center}
+.tree{font-size:clamp(205px,48vw,320px);line-height:1;filter:drop-shadow(0 18px 20px #061a14);position:relative;z-index:1}
+.star{position:absolute;top:2px;left:50%;transform:translateX(-50%);font-size:48px;color:var(--gold);text-shadow:0 0 18px #f8dc94;z-index:2}
+.ornament{position:absolute;font-size:27px;z-index:2;filter:drop-shadow(0 2px 4px #061a14)}.o1{top:100px;left:22%}.o2{top:150px;right:18%}.o3{top:210px;left:16%}.o4{top:250px;right:20%}.o5{top:300px;left:40%}.gift{position:absolute;bottom:4px;font-size:43px;z-index:2}.g1{left:19%}.g2{right:18%}.g3{left:43%;bottom:-5px;font-size:34px}
+.card{max-width:650px;margin:0 auto;background:rgba(255,248,235,.08);border:1px solid rgba(231,201,139,.55);border-radius:18px;padding:26px 22px;backdrop-filter:blur(5px);box-shadow:0 15px 45px #061a1440}.card h2{font-size:27px;font-weight:400;margin:0 0 9px;color:#fff2d8}.card p{font:14px/1.7 Arial,sans-serif;color:var(--muted);margin:0 auto 20px;max-width:470px}
+.btn{display:inline-block;background:var(--red);color:#fff8eb;text-decoration:none;padding:15px 25px;border-radius:999px;font: bold 13px Arial,sans-serif;letter-spacing:.06em;box-shadow:0 5px 0 #651a27;transition:transform .15s,background .15s}.btn:hover{background:#b83a49;transform:translateY(-2px)}.note{font:12px Arial,sans-serif;color:#d8c9ae;margin-top:17px}.footer{margin-top:28px;color:#d9c8a7;font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:480px){.scene{height:340px}.gift{font-size:36px}.card{padding:23px 17px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="kicker">A little Christmas magic</div>
+  <h1>Jeevana's <span>Christmas</span> Tree</h1>
+  <p class="sub">A place for warm wishes, favourite memories, and little notes from the people who make life special.</p>
+  <div class="rule"></div>
+  <div class="scene" aria-label="Decorated Christmas tree">
+    <div class="star">✦</div><div class="tree">🎄</div>
+    <span class="ornament o1">🔴</span><span class="ornament o2">🟡</span><span class="ornament o3">🔴</span><span class="ornament o4">🟡</span><span class="ornament o5">🔴</span>
+    <span class="gift g1">🎁</span><span class="gift g2">🎁</span><span class="gift g3">🎀</span>
+  </div>
+  <section class="card">
+    <h2>Leave a little love 💌</h2>
+    <p>Pick a thought, a memory, or a Christmas wish and leave Jeevana a message. Please add your name so she knows who it's from.</p>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdyUzay48u5dBs-cu0w4NuGOXkoB2UQifCu5BcABQioO3rP9Q/viewform?usp=sharing" target="_blank" rel="noopener">WRITE A MESSAGE</a>
+    <div class="note">Named messages only · Made with Christmas cheer</div>
+  </section>
+  <div class="footer">Merry Christmas · With love, Jeevana</div>
+</main>
+</body>
+</html>
